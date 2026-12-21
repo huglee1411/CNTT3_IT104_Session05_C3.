@@ -1,0 +1,23 @@
+/* S05-C3 - Lop ve cuoi tuan But Chi Mau */
+h1,
+h2,
+h3 {
+  font-family: Tahoma, sans-serif;
+  color: #22577a;
+}
+
+nav a {
+  font-weight: 700;
+  color: #22577a;
+  text-decoration: none;
+}
+
+.fee {
+  font-weight: 700;
+  color: #a33d1f;
+}
+
+footer p {
+  font-size: 14px;
+  color: #555555;
+}
